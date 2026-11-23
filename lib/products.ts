@@ -85,6 +85,14 @@ export const PRODUCTS: Product[] = [
     alt: "Manta tejida al crochet con ondas rosadas, blancas y beige y conejitos en el borde",
   },
   {
+    id: "conejita-flores",
+    name: "Conejita con flores",
+    description: "Orejas largas, gorrito rosa y saquito con florcitas y botones. Un amor para regalar.",
+    category: "Amigurumis",
+    image: "/products/amigurumi-conejita-flores.webp",
+    alt: "Conejita amigurumi blanca de orejas largas con gorro rosa, saquito rosa con flores blancas y pantalón fucsia",
+  },
+  {
     id: "conejo",
     name: "Conejo orejón",
     description: "De orejas largas y color avellana, suavecito para acompañar siestas.",
