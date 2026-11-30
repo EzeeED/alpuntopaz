@@ -93,6 +93,14 @@ export const PRODUCTS: Product[] = [
     alt: "Conejita amigurumi blanca de orejas largas con gorro rosa, saquito rosa con flores blancas y pantalón fucsia",
   },
   {
+    id: "patito",
+    name: "Patito con sombrero",
+    description: "Amarillito, con piquito y patitas naranjas y su sombrero de ala para el sol.",
+    category: "Amigurumis",
+    image: "/products/amigurumi-patito.webp",
+    alt: "Patito amigurumi amarillo con pico y patas naranjas y sombrero de ala color mostaza",
+  },
+  {
     id: "conejo",
     name: "Conejo orejón",
     description: "De orejas largas y color avellana, suavecito para acompañar siestas.",
