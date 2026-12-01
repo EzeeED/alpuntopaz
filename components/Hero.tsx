@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { asset, waLink } from "@/lib/site";
 import { LineHeart, LineYarn } from "./Decor";
-import { HeartIcon } from "./Icons";
+import { HeartIcon, PinIcon } from "./Icons";
 
 export default function Hero() {
   return (
@@ -49,7 +49,12 @@ export default function Hero() {
 
         {/* Texto */}
         <div className="text-center md:text-left">
-          <p className="eyebrow mb-3">Crochet artesanal en Uruguay</p>
+          <p className="mb-5 inline-flex items-center gap-2 rounded-full border-2 border-vino/20 bg-white/80 px-4 py-2 text-sm font-bold uppercase tracking-wider text-tinta shadow-suave sm:text-base">
+            <PinIcon className="h-5 w-5 shrink-0 text-vino" />
+            <span>
+              Crochet artesanal en <span className="text-vino">Uruguay</span>
+            </span>
+          </p>
           <h1 className="text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
             Tejido a mano, con amor, desde hace 10 años
           </h1>
