@@ -55,7 +55,7 @@ export default function WhatsAppFloat() {
       >
         {seen && (
           <div className="relative rounded-2xl bg-white py-3 pl-4 pr-10 text-sm text-tinta shadow-suave-lg">
-            <p className="font-bold text-vino">¿Hablamos? 👋</p>
+            <p className="font-bold text-vino">¿Hablamos? 👋🏻</p>
             <p>Consultame lo que quieras por WhatsApp.</p>
             <button
               type="button"
