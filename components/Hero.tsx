@@ -40,7 +40,7 @@ export default function Hero() {
                 </text>
               </svg>
               <div aria-hidden="true" className="leading-none">
-                <span className="block font-serif text-3xl font-bold">+10</span>
+                <span className="count-up block font-serif text-3xl font-bold">+</span>
                 <span className="block font-script text-lg">años tejiendo</span>
               </div>
             </div>
