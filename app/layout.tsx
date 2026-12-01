@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="es-UY" className={`${fraunces.variable} ${nunito.variable} ${dancing.variable}`}>
       <body className="bg-crema font-sans text-tinta antialiased">
         <noscript>
-          <style>{`.reveal{opacity:1;transform:none}`}</style>
+          <style>{`.reveal{opacity:1;transform:none}.count-js{display:none}`}</style>
         </noscript>
         {children}
       </body>

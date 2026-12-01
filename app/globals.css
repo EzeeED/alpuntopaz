@@ -36,28 +36,6 @@
   }
 }
 
-/* Contador "+10" de la insignia: sube de 0 a 10 al cargar (solo CSS, sin parpadeo) */
-@property --anios {
-  syntax: "<integer>";
-  initial-value: 10;
-  inherits: false;
-}
-.count-up {
-  counter-reset: anios var(--anios);
-  animation: contar 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.4s both;
-}
-.count-up::after {
-  content: counter(anios);
-}
-@keyframes contar {
-  from {
-    --anios: 0;
-  }
-  to {
-    --anios: 10;
-  }
-}
-
 /* Fade-in al hacer scroll */
 .reveal {
   opacity: 0;
