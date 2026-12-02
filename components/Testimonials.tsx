@@ -158,7 +158,7 @@ export default function Testimonials() {
       </Reveal>
 
       <Reveal className="mt-12 text-center">
-        <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary">
+        <a href={INSTAGRAM_URL} data-umami-event="Clic Instagram" data-umami-event-ubicacion="Opiniones" target="_blank" rel="noopener noreferrer" className="btn-secondary">
           <InstagramIcon className="h-5 w-5" />
           Ver más trabajos en Instagram
         </a>

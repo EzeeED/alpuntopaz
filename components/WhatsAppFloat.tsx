@@ -72,6 +72,7 @@ export default function WhatsAppFloat() {
 
       <a
         href={waLink()}
+        data-umami-event="Clic WhatsApp" data-umami-event-ubicacion="Botón flotante"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Escribinos por WhatsApp"

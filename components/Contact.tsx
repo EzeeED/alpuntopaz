@@ -12,7 +12,7 @@ export default function Contact() {
 
       <div className="mx-auto grid max-w-4xl gap-5 md:grid-cols-2 md:gap-6">
         <Reveal>
-          <a href={waLink()} target="_blank" rel="noopener noreferrer" className="card flex items-center gap-5 p-6 sm:p-8">
+          <a href={waLink()} data-umami-event="Clic WhatsApp" data-umami-event-ubicacion="Contacto" target="_blank" rel="noopener noreferrer" className="card flex items-center gap-5 p-6 sm:p-8">
             <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-[#1F7A4D] text-white">
               <WhatsAppIcon className="h-8 w-8" />
             </span>
@@ -23,7 +23,7 @@ export default function Contact() {
           </a>
         </Reveal>
         <Reveal delay={100}>
-          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="card flex items-center gap-5 p-6 sm:p-8">
+          <a href={INSTAGRAM_URL} data-umami-event="Clic Instagram" data-umami-event-ubicacion="Contacto" target="_blank" rel="noopener noreferrer" className="card flex items-center gap-5 p-6 sm:p-8">
             <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-gradient-to-br from-vino via-rosa to-mimbre text-white">
               <InstagramIcon className="h-8 w-8" />
             </span>

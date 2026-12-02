@@ -103,6 +103,8 @@ export default function Products() {
               type="button"
               aria-pressed={active === cat}
               onClick={() => select(cat)}
+              data-umami-event="Filtro productos"
+              data-umami-event-categoria={cat}
               className={`rounded-full border-2 px-5 py-2 font-semibold transition ${
                 active === cat
                   ? "border-vino bg-vino text-white shadow-suave"

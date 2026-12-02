@@ -25,6 +25,9 @@ export default function ProductCard({ product }: { product: Product }) {
           <span className="text-sm font-semibold text-tinta/70">Consultar precio</span>
           <a
             href={waLink(`Hola Al Punto Paz! Quiero consultar por: ${product.name}`)}
+            data-umami-event="Lo quiero"
+            data-umami-event-producto={product.name}
+            data-umami-event-categoria={product.category}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary px-5 py-2.5 text-sm"

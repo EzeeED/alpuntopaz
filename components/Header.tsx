@@ -53,6 +53,7 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <a
             href={waLink("Hola Al Punto Paz! Quiero hacer un pedido.")}
+            data-umami-event="Clic WhatsApp" data-umami-event-ubicacion="Header"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary hidden px-5 py-2.5 text-sm sm:inline-flex"
@@ -95,6 +96,7 @@ export default function Header() {
           <li className="pt-2">
             <a
               href={waLink("Hola Al Punto Paz! Quiero hacer un pedido.")}
+              data-umami-event="Clic WhatsApp" data-umami-event-ubicacion="Menú móvil"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary w-full"

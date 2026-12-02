@@ -66,11 +66,12 @@ export default function Hero() {
             Prendas, accesorios y detalles únicos al crochet.
           </p>
           <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center md:justify-start">
-            <a href="#productos" className="btn-primary w-full sm:w-auto">
+            <a href="#productos" data-umami-event="Clic Ver productos" className="btn-primary w-full sm:w-auto">
               Ver productos
             </a>
             <a
               href={waLink("Hola Al Punto Paz! Quiero encargar algo personalizado.")}
+              data-umami-event="Clic WhatsApp" data-umami-event-ubicacion="Hero – Encargar personalizado"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary w-full sm:w-auto"

@@ -29,6 +29,7 @@ export default function Footer() {
         <div className="flex gap-3">
           <a
             href={waLink()}
+            data-umami-event="Clic WhatsApp" data-umami-event-ubicacion="Footer"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Escribinos por WhatsApp"
@@ -38,6 +39,7 @@ export default function Footer() {
           </a>
           <a
             href={INSTAGRAM_URL}
+            data-umami-event="Clic Instagram" data-umami-event-ubicacion="Footer"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Seguinos en Instagram"

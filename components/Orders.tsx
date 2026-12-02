@@ -68,6 +68,7 @@ export default function Orders() {
       <Reveal className="mt-10 text-center">
         <a
           href={waLink("Hola Al Punto Paz! Tengo una idea para un encargo personalizado: ")}
+          data-umami-event="Clic WhatsApp" data-umami-event-ubicacion="Encargos – Contame tu idea"
           target="_blank"
           rel="noopener noreferrer"
           className="btn-primary px-8 py-4 text-lg"
