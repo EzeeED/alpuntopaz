@@ -85,6 +85,14 @@ export const PRODUCTS: Product[] = [
     alt: "Manta tejida al crochet con ondas rosadas, blancas y beige y conejitos en el borde",
   },
   {
+    id: "funda-mate",
+    name: "Funda para mate",
+    description: "Rosada con bordes crudos, líneas bordadas y una margarita en el frente.",
+    category: "Hogar",
+    image: "/products/hogar-funda-mate.webp",
+    alt: "Funda para mate tejida al crochet en rosa con bordes crudos, líneas naranjas y una margarita bordada",
+  },
+  {
     id: "conejita-flores",
     name: "Conejita con flores",
     description: "Orejas largas, gorrito rosa y saquito con florcitas y botones. Un amor para regalar.",
@@ -99,6 +107,14 @@ export const PRODUCTS: Product[] = [
     category: "Amigurumis",
     image: "/products/amigurumi-patito.webp",
     alt: "Patito amigurumi amarillo con pico y patas naranjas y sombrero de ala color mostaza",
+  },
+  {
+    id: "jorge-curioso",
+    name: "Jorge el Curioso",
+    description: "El monito más curioso, con su sombrero amarillo y una gran sonrisa bordada.",
+    category: "Amigurumis",
+    image: "/products/amigurumi-jorge.webp",
+    alt: "Monito amigurumi marrón con cara, manos y pies color crudo, sonrisa bordada y sombrero amarillo",
   },
   {
     id: "conejo",
@@ -139,6 +155,14 @@ export const PRODUCTS: Product[] = [
     category: "Bebés",
     image: "/products/bebes-manoplas.webp",
     alt: "Manoplas blancas de recién nacido tejidas al crochet con cinta de raso",
+  },
+  {
+    id: "bolso-celular",
+    name: "Bolso porta celular",
+    description: "Azul, con tapita y botón, correa cruzada y una nena de sombrero entre flores tejidas.",
+    category: "Accesorios",
+    image: "/products/accesorio-bolso-celular.webp",
+    alt: "Bolso porta celular azul tejido al crochet con correa larga, tapa con botón y aplique de una nena con sombrero y flores",
   },
   {
     id: "llavero-jirafa-pollito",
